@@ -2,167 +2,152 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Bloom</title>
-    <meta name="description" content="A calm, modern landing page template." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jenny Turns 10! · Birthday Celebration at Chico’s</title>
+    <meta name="description" content="Join us Saturday at 2pm at Chico’s to celebrate Jenny’s 10th birthday. Crafts, cupcakes, dancing and lots of sparkle! RSVP on this page." />
 
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Local styles required by CI -->
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <div class="page-shell">
-      <header class="container nav">
-        <a class="brand" href="#top" aria-label="Home">
-          <span class="brand-mark"></span>
-          Bloom
-        </a>
-        <nav class="nav-links">
-          <a href="#features">Features</a>
-          <a href="#story">Story</a>
-          <a href="#cta">Pricing</a>
-        </nav>
-        <div class="nav-actions">
-          <a class="ghost" href="#features">Explore</a>
-          <a class="pill" href="#cta">Start free</a>
+    <a class="skip-link" href="#hero">Skip to content</a>
+
+    <header class="container nav" role="navigation" aria-label="Birthday page">
+      <a class="brand" href="#hero" aria-label="Jenny turns 10 home">
+        <span class="brand-mark" aria-hidden="true">🎈</span>
+        <span class="brand-text">Jenny • 10</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#details">Details</a>
+        <a href="#activities">Activities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="pill" href="#rsvp">Save the Date</a>
+      </div>
+    </header>
+
+    <main id="hero" class="container main">
+      <!-- Hero / Intro -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-copy">
+          <span class="timeline-badge" aria-label="Event quick info">📅 Saturday · 2pm · Chico’s</span>
+          <h1>Jenny Turns 10!</h1>
+          <p class="lede">Join us for a magical celebration with crafts, cupcakes, and a dance floor made for twirls. Bring your smiles and sparkle—everyone’s invited!</p>
+          <div class="hero-actions">
+            <a class="pill" href="#rsvp">Save the Date</a>
+            <a class="ghost" href="#details">See event details</a>
+          </div>
         </div>
-      </header>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="balloon b1">🎈</div>
+          <div class="balloon b2">🎉</div>
+          <div class="balloon b3">✨</div>
+        </div>
+      </section>
 
-      <main id="top" class="container">
-        <section class="hero">
-          <div class="hero-copy">
-            <div class="badge">Fresh drop · crafted for clarity</div>
-            <h1>Build a landing page people fall in love with.</h1>
-            <p class="lede">
-              A light, airy one-page template with room to tell your story, highlight what
-              matters, and guide visitors toward a single, confident action.
-            </p>
-            <div class="hero-actions">
-              <a class="pill" href="#cta">Launch in minutes</a>
-              <a class="ghost" href="#features">See what’s inside</a>
-            </div>
-            <ul class="highlights">
-              <li>Responsive out of the box</li>
-              <li>Typography that stays calm under pressure</li>
-              <li>No build tools—just edit and ship</li>
+      <!-- Event Details -->
+      <section id="details" class="section details" aria-labelledby="details-heading">
+        <div class="section-head">
+          <p class="eyebrow">Event details</p>
+          <h2 id="details-heading">Celebrating Jenny with color and joy.</h2>
+          <p class="muted">We can’t wait to gather friends and family for an afternoon full of crafts, cupcakes, music, and memories.</p>
+        </div>
+        <div class="details-grid">
+          <article class="about">
+            <h3 class="h3">About Jenny</h3>
+            <p>Jenny loves drawing, glittery stickers, baking mini cupcakes, and learning new dance moves. Her perfect party? Bright, creative, and full of surprises—just like her!</p>
+            <p>Dress comfy and colorful. Grown‑ups welcome to join the fun!</p>
+          </article>
+
+          <aside class="snapshot" aria-label="Event snapshot">
+            <h3 class="h3">Event Snapshot</h3>
+            <ul class="snapshot-list">
+              <li><span class="icon">📅</span><span class="label">Date</span><span class="value">Saturday, [Month Day]</span></li>
+              <li><span class="icon">⏰</span><span class="label">Time</span><span class="value">2:00 PM</span></li>
+              <li><span class="icon">📍</span><span class="label">Venue</span><span class="value">Chico’s — <em>Downtown Chico’s – Main Street</em></span></li>
+              <li><span class="icon">🎨</span><span class="label">Theme</span><span class="value">Bright, creative, and full of surprises</span></li>
             </ul>
-          </div>
-          <div class="hero-visual">
-            <div class="glass-card">
-              <p class="eyebrow">Live preview</p>
-              <h3>Less noise, more delight.</h3>
-              <p>
-                Swap copy, adjust colors, and keep the structure. This is your canvas for a
-                graceful announcement, product launch, or portfolio piece.
-              </p>
-              <div class="stat-row">
-                <div>
-                  <div class="stat-number">98%</div>
-                  <small>Happier first impressions</small>
-                </div>
-                <div>
-                  <div class="stat-number">5 min</div>
-                  <small>From clone to live</small>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          </aside>
+        </div>
+      </section>
 
-        <section id="features" class="section">
-          <div class="section-head">
-            <p class="eyebrow">What’s included</p>
-            <h2>Elegant defaults you can trust.</h2>
-            <p class="muted">
-              Clean spacing, balanced colors, and thoughtful microcopy—so you can focus on
-              your product instead of pixels.
-            </p>
-          </div>
-          <div class="grid">
-            <article class="feature-card">
-              <div class="icon">✨</div>
-              <h3>Light aesthetic</h3>
-              <p>Soft gradients, airy whitespace, and friendly typography guide the eye.</p>
-            </article>
-            <article class="feature-card">
-              <div class="icon">⚡️</div>
-              <h3>Fast by default</h3>
-              <p>Zero build tools or dependencies—just static files ready for any host.</p>
-            </article>
-            <article class="feature-card">
-              <div class="icon">📱</div>
-              <h3>Responsive</h3>
-              <p>Layouts adapt fluidly across breakpoints without extra work.</p>
-            </article>
-            <article class="feature-card">
-              <div class="icon">🧭</div>
-              <h3>Clear pathways</h3>
-              <p>Calls-to-action stay visible and consistent from hero to footer.</p>
-            </article>
-          </div>
-        </section>
+      <!-- Activities & Attractions -->
+      <section id="activities" class="section activities" aria-labelledby="activities-heading">
+        <div class="section-head">
+          <p class="eyebrow">What’s planned</p>
+          <h2 id="activities-heading">Activities & Attractions</h2>
+          <p class="muted">A little schedule to keep the fun flowing. Times are approximate—follow the giggles!</p>
+        </div>
+        <div class="grid cards">
+          <article class="card"><div class="card-icon">🎨</div><h3>Craft Station</h3><p>Make friendship bracelets, decorate crowns, and add all the sparkles.</p></article>
+          <article class="card"><div class="card-icon">🕺</div><h3>Dance Party</h3><p>Kid‑friendly hits and a mini dance‑off—grown‑ups may be invited, too!</p></article>
+          <article class="card"><div class="card-icon">🧁</div><h3>Cupcake Bar</h3><p>Choose your frosting, sprinkles, and a special topper for the birthday star.</p></article>
+          <article class="card"><div class="card-icon">📸</div><h3>Photo Wall</h3><p>Strike a pose with props and colorful backdrops to remember the day.</p></article>
+        </div>
+        <div class="schedule">
+          <div class="schedule-item"><span class="t">2:00</span><span>Arrival & snacks</span></div>
+          <div class="schedule-item"><span class="t">2:30</span><span>Craft time</span></div>
+          <div class="schedule-item"><span class="t">3:00</span><span>Cupcakes & wishes</span></div>
+          <div class="schedule-item"><span class="t">3:20</span><span>Dance party & photos</span></div>
+        </div>
+      </section>
 
-        <section id="story" class="section split">
-          <div class="section-head">
-            <p class="eyebrow">Story</p>
-            <h2>Designed for teams who crave simplicity.</h2>
-            <p class="muted">
-              Whether you’re announcing a launch or collecting signups, Bloom keeps things
-              poised and purposeful. Swap in your copy, drop in a few visuals, and you’re ready.
-            </p>
-          </div>
-          <div class="list-card">
-            <div class="list-row">
-              <div class="dot"></div>
-              <div>
-                <h4>Built to feel confident</h4>
-                <p>Every section reinforces a single outcome. Nothing extra, nothing loud.</p>
-              </div>
-            </div>
-            <div class="list-row">
-              <div class="dot"></div>
-              <div>
-                <h4>Guided by calm motion</h4>
-                <p>Subtle transitions add depth without distracting from the message.</p>
-              </div>
-            </div>
-            <div class="list-row">
-              <div class="dot"></div>
-              <div>
-                <h4>Ready for any brand</h4>
-                <p>Neutral palette and sensible spacing make customization painless.</p>
-              </div>
-            </div>
-          </div>
-        </section>
+      <!-- Gallery / Inspiration -->
+      <section id="gallery" class="section gallery" aria-labelledby="gallery-heading">
+        <div class="section-head">
+          <p class="eyebrow">Color & inspiration</p>
+          <h2 id="gallery-heading">A peek at the party vibe</h2>
+        </div>
+        <div class="tiles">
+          <figure class="tile t1"><figcaption>Cupcake Station</figcaption></figure>
+          <figure class="tile t2"><figcaption>Balloon Arch</figcaption></figure>
+          <figure class="tile t3"><figcaption>Confetti Corners</figcaption></figure>
+          <figure class="tile t4"><figcaption>Dance Floor</figcaption></figure>
+          <figure class="tile t5"><figcaption>Craft Table</figcaption></figure>
+          <figure class="tile t6"><figcaption>Photo Wall</figcaption></figure>
+        </div>
+      </section>
 
-        <section id="cta" class="section cta">
-          <div class="cta-inner">
-            <div>
-              <p class="eyebrow">Call to action</p>
-              <h2>Fall in love with your launch.</h2>
-              <p class="muted">
-                Ship the most lovable version of your story today. Update the copy, adjust the
-                accent color, and publish—no fuss.
-              </p>
-            </div>
-            <div class="cta-actions">
-              <button class="pill" id="ctaButton" type="button">Make it yours</button>
-              <p class="small" id="ctaResult" aria-live="polite"></p>
-            </div>
+      <!-- RSVP -->
+      <section id="rsvp" class="section rsvp" aria-labelledby="rsvp-heading">
+        <div class="section-head">
+          <p class="eyebrow">RSVP</p>
+          <h2 id="rsvp-heading">RSVP to Celebrate</h2>
+          <p class="muted">Please let us know by <strong>[Date]</strong> so we can plan crafts and cupcakes.</p>
+        </div>
+        <form id="rsvpForm" class="rsvp-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
           </div>
-        </section>
-      </main>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <button class="pill" type="submit">Send RSVP</button>
+          <p id="rsvpNote" class="small" aria-live="polite"></p>
+          <small class="contact muted">Questions? Call Parent at 555‑1234</small>
+        </form>
+      </section>
+    </main>
 
-      <footer class="container footer">
-        <small>© <span id="year"></span> Bloom—crafted for clarity.</small>
-      </footer>
-    </div>
+    <footer class="container footer">
+      <nav class="footer-nav"><a href="#hero">Back to top</a> • <a href="#details">Details</a> • <a href="#rsvp">RSVP</a></nav>
+      <small class="muted">© <span id="year"></span> Can’t wait to celebrate with you!</small>
+    </footer>
 
+    <!-- Local script required by CI -->
     <script src="./script.js" defer></script>
+
+    <!-- Toast container for RSVP feedback -->
+    <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
   </body>
 </html>
+
